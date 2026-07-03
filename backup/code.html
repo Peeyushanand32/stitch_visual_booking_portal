@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en" style="width: 1280px; height: 3234px; overflow: hidden; position: relative;">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "on-tertiary-container": "#c4d6ff",
+                            "inverse-on-surface": "#ebf2f4",
+                            "secondary-container": "#80f98b",
+                            "on-secondary-fixed-variant": "#00531a",
+                            "on-tertiary-fixed": "#001a41",
+                            "on-primary-fixed": "#002110",
+                            "surface-variant": "#dde4e6",
+                            "surface-bright": "#f4fafd",
+                            "on-background": "#161d1f",
+                            "outline": "#6f7a70",
+                            "on-surface": "#161d1f",
+                            "inverse-primary": "#81d9a1",
+                            "surface-tint": "#046d3f",
+                            "tertiary-fixed": "#d8e2ff",
+                            "surface-container-highest": "#dde4e6",
+                            "outline-variant": "#bec9be",
+                            "on-primary-container": "#91e9b0",
+                            "error": "#ba1a1a",
+                            "surface-dim": "#d4dbdd",
+                            "tertiary": "#004290",
+                            "primary": "#00502d",
+                            "on-error": "#ffffff",
+                            "primary-container": "#006b3e",
+                            "on-secondary": "#ffffff",
+                            "on-secondary-container": "#007327",
+                            "surface-container": "#e8eff1",
+                            "primary-fixed-dim": "#81d9a1",
+                            "secondary-fixed-dim": "#66df75",
+                            "error-container": "#ffdad6",
+                            "secondary-fixed": "#83fc8e",
+                            "primary-fixed": "#9df5bc",
+                            "inverse-surface": "#2b3234",
+                            "tertiary-container": "#0059bc",
+                            "on-tertiary": "#ffffff",
+                            "background": "#f4fafd",
+                            "on-surface-variant": "#3f4941",
+                            "surface": "#f4fafd",
+                            "secondary": "#006e25",
+                            "surface-container-lowest": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "on-primary-fixed-variant": "#00522e",
+                            "surface-container-low": "#eef5f7",
+                            "on-primary": "#ffffff",
+                            "tertiary-fixed-dim": "#adc7ff",
+                            "on-secondary-fixed": "#002106",
+                            "on-tertiary-fixed-variant": "#004493",
+                            "surface-container-high": "#e2e9ec"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                        },
+                        "spacing": {
+                            "gutter": "24px",
+                            "stack-lg": "32px",
+                            "container-max": "1200px",
+                            "margin-mobile": "20px",
+                            "margin-desktop": "64px",
+                            "stack-md": "16px",
+                            "section-padding": "80px",
+                            "stack-sm": "8px"
+                        },
+                        "fontFamily": {
+                            "body-lg": ["Work Sans"],
+                            "label-sm": ["Work Sans"],
+                            "body-md": ["Work Sans"],
+                            "headline-lg": ["Manrope"],
+                            "headline-md": ["Manrope"],
+                            "headline-xl": ["Manrope"],
+                            "label-md": ["Work Sans"],
+                            "headline-lg-mobile": ["Manrope"]
+                        },
+                        "fontSize": {
+                            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "label-sm": ["12px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                            "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                            "headline-lg": ["32px", { "lineHeight": "1.25", "fontWeight": "700" }],
+                            "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                            "headline-xl": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                            "headline-lg-mobile": ["26px", { "lineHeight": "1.25", "fontWeight": "700" }]
+                        }
+                    },
+                },
+            }
+        } catch (_e) { }</script>
+</head>
+
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+    <!-- Top Navigation Bar -->
+    <header
+        class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+        <div class="flex items-center gap-stack-sm">
+            <div class="w-10 h-10 bg-primary-container rounded-full flex items-center justify-center">
+                <span class="material-symbols-outlined text-on-primary" style="font-variation-settings: 'FILL' 1;"
+                    data-original-icon="medical_services">medical_services</span>
+            </div>
+            <span class="font-headline-md text-headline-md font-bold text-primary hidden md:block">Arogya
+                Electrohomeopathic</span>
+            <span class="font-headline-md text-headline-md font-bold text-primary md:hidden">AEHC</span>
+        </div>
+        <nav class="hidden lg:flex items-center gap-gutter">
+            <a class="font-body-md text-secondary font-bold nav-link-active" href="#">Home</a>
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="#">About</a>
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="#">Appointment</a>
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="downloads.html">Download</a>
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="#">Mission</a>
+        </nav>
+        <button
+            class="bg-primary-container text-on-primary px-6 py-3 rounded-xl font-label-md hover:opacity-90 transition-all active:scale-95 shadow-lg shadow-primary-container/20">
+            Book Now
+        </button>
+    </header>
+    <main class="pt-20">
+        <!-- Hero Section (Manual Slideshow) -->
+        <div id="hero-slider" class="h-full relative">
+            <!-- Slide 1 -->
+            <div>
+                <img src="https://img.sanishtech.com/u/d327cb803e225ca46a76e7ef8af28753.jpeg"
+                    alt="WhatsApp Image 2026-06-28 at 1.19.24 PM" width="1600" height="914" loading="lazy"
+                    style="max-width:100%;height:auto;">
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div>
+            <img src="https://img.sanishtech.com/u/9a3e112a9851b5fa90b4743cf9b7b9ae.jpeg"
+                alt="WhatsApp Image 2026-07-02 at 11.24.20 PM" loading="lazy" style="max-width:100%;height:auto;">
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="hero-slide h-full relative">
+            <img src="https://img.sanishtech.com/u/44b7842ab90dd51a190fc8e82d69d4d7.jpeg"
+                alt="WhatsApp Image 2026-07-02 at 11.24.20 PM (1)" width="1600" height="618" loading="lazy"
+                style="max-width:100%;height:auto;">
+            <div class="absolute inset-0 bg-black/40 flex items-center justify-center text-center p-margin-mobile">
+
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="hero-slide h-full relative">
+                <img src="https://img.sanishtech.com/u/44b7842ab90dd51a190fc8e82d69d4d7.jpeg"
+                    alt="WhatsApp Image 2026-07-02 at 11.24.20 PM (1)" width="1600" height="618" loading="lazy"
+                    style="max-width:100%;height:auto;">
+            </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="hero-slide h-full relative">
+            <img class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida/AP1WRLtTFwPUes1RR56d96fL8craRh0mPiVNjAFsyfg8HpoLZUGjlPhTewHq6ZUPSh0JOpwMqulbYArPuyVCQxY5dqPn85abSRpr-QobxZw2oJtKBDDBKq6Mp5-6gWvqRl1FU_eQ_sNOouCI74JKkSccHzYfwwdzFqhKku3gqHJ1M9whGT1LzExIuFf9aMgRsA5lehCr0zjgrNzc3-0SpVIVbbO9SbE9ydjwW7EiK4NvS5cPJmbSztG7rQGMAOo"
+                alt="Advanced Diagnostics">
+            <div class="absolute inset-0 bg-black/40 flex items-center justify-center text-center p-margin-mobile">
+
+            </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="hero-slide h-full relative">
+            <img class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida/AP1WRLt69P9TYX97RkwaabLB8NzHz6OZPxrOukEeCjWv4bJxsH8NxdVub-MLJp8ja2iai4fNh0ZPxeESDkwmi7Qygas3yo_2LBVh6PGitF-tVZyTZ8ZMnbuX3IGUxuRqRPURJ6yz9bIBNo1h3tf75Xv0cvcaCAUdygaib8Dpb1IvOMw56D55qWI3M1R6qP7iUIPBTiuEQV7WDc9Xo4ZBsXKzKsg1Ew2N9YTsziHro2dxWrxdZpkKkemTZ-M5qOs"
+                alt="Holistic Healing">
+
+        </div>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button onclick="prevSlide()"
+            class="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors z-20">
+            <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <button onclick="nextSlide()"
+            class="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors z-20">
+            <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+
+        <!-- Pagination Dots -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3 z-20">
+            <button onclick="goToSlide(0)" class="pagination-dot w-3 h-3 rounded-full bg-white transition-all"></button>
+            <button onclick="goToSlide(1)"
+                class="pagination-dot w-3 h-3 rounded-full bg-white/50 transition-all"></button>
+            <button onclick="goToSlide(2)"
+                class="pagination-dot w-3 h-3 rounded-full bg-white/50 transition-all"></button>
+            <button onclick="goToSlide(3)"
+                class="pagination-dot w-3 h-3 rounded-full bg-white/50 transition-all"></button>
+            <button onclick="goToSlide(4)"
+                class="pagination-dot w-3 h-3 rounded-full bg-white/50 transition-all"></button>
+            <button onclick="goToSlide(5)"
+                class="pagination-dot w-3 h-3 rounded-full bg-white/50 transition-all"></button>
+        </div>
+        </section>
+
+        <!-- About Our Doctor Section -->
+        <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center transition-all duration-700 opacity-100 translate-y-0">
+                <div class="order-2 md:order-1 relative">
+                    <div class="absolute -left-4 top-4 w-full h-full border-2 border-secondary rounded-2xl -z-10"></div>
+                    <img class="w-full rounded-2xl shadow-xl aspect-square object-cover" src="https://img.sanishtech.com/u/bd4604382e3066481aa9af8bb4ca84b9.jpeg" alt="WhatsApp Image 2026-07-02 at 11.25.31 PM" width="524" height="490" loading="lazy" style="max-width:100%;height:auto;">
+                    <div class="absolute -bottom-6 -right-6 bg-primary p-6 rounded-2xl text-white shadow-lg">
+                        <p class="font-headline-md">15+ Years</p>
+                        <p class="text-label-sm opacity-80 uppercase tracking-widest">Experience</p>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 space-y-stack-md">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-[2px] bg-secondary"></div>
+                        <span class="text-secondary font-bold uppercase tracking-widest text-label-md">About Our
+                            Doctor</span>
+                    </div>
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface">Pioneering Electrohomeopathic
+                        Excellence</h2>
+                    <p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Arogya Electrohomeopathic Center is a medical center institution that redefines the standards of
+                        excellence in healthcare services and brings together the best of medical intelligence. Our
+                        unmatched quality standards coupled with cutting-edge medical intelligence enable us to provide
+                        personalized healthcare services.
+                    </p>
+                    <p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Tradition and experience have shaped the core of this center and our belief in ethical and
+                        transparent medical practices has made us the preferred healthcare destination for more than
+                        2,000 patients. Arogya Electrohomeopathic Center is not just a medical centre, but it is
+                        actually a holy temple that provides health.
+                    </p>
+                    <div class="grid grid-cols-2 gap-stack-md pt-stack-sm">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary"
+                                style="font-variation-settings: 'FILL' 1;">verified</span>
+                            <span class="font-label-md">Certified Expert</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary"
+                                style="font-variation-settings: 'FILL' 1;">group</span>
+                            <span class="font-label-md">2000+ Happy Patients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Our Specializations Slider -->
+        <section class="py-section-padding bg-surface-container-low px-margin-mobile md:px-margin-desktop">
+            <div class="max-w-container-max mx-auto transition-all duration-700 opacity-100 translate-y-0">
+                <div class="text-center mb-16 space-y-2">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface">Our Specializations</h2>
+                    <p class="text-on-surface-variant max-w-xl mx-auto">Comprehensive natural treatments for a wide
+                        range of medical conditions through electrohomeopathic science.</p>
+                </div>
+                <div class="relative group/slider">
+                    <!-- Navigation Buttons -->
+                    <button onclick="this.nextElementSibling.scrollBy({left: -300, behavior: 'smooth'})"
+                        class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 z-10 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center shadow-xl opacity-0 group-hover/slider:opacity-100 transition-opacity duration-300 hover:bg-primary-container">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+
+                    <!-- Scrollable Container -->
+                    <div class="flex overflow-x-auto gap-gutter pb-8 snap-x snap-mandatory scroll-smooth no-scrollbar"
+                        style="scrollbar-width: none; -ms-overflow-style: none;">
+                        <!-- Sciatica -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWKmShVDK_uzNKzXX8vxQBv9aLF7fn4R0Rs71sxJiXRUGMk1xxSOZJo6XZNFlPSLsqsoFd3tbS2bKLU9OWBwg1IAsl-UZplh8JWX3DmY2tL5AfYvXfRcsg1dluFmmJa5BtsM8BlgVBjL73DvkmSQF3i_L8iB84aibx95ZJ77LS1TGkP_1en3oANm2c4I_7gM0-VX0Ov0a4q8NWxYiYA_HbX7ZzeShRsOiTI66Ur3fli5KdiRcYTvqRX4hhib6WOJZK6j6ADJRHsl4">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    Sciatica</p>
+                            </div>
+                        </div>
+
+                        <!-- Thyroid -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB12UIG5U7WJmTsTtyk4vymEIwkCW3q0y7n5QENmpKYGjh8ADutzKLZ5B1TGANNQfo6phtzVk4_5-pjs2mggE_AjTtQZ6QEToWvzVO5K4xvVKL-4smjrEQmNHIq5frxWafpKMSEtRxbWXLlUD1Uz9AEeZutMn-AtnbmFPkp02P1qyuzrOU6xzSsVyCZ08XxbBb9N3nCsb1VcfchnVnWrowc4oRrp05nA131k2ZXCo7IckUWUDiLPNEo2hZpM2jlgzGiIj-V5PFrF8U">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    Thyroid</p>
+                            </div>
+                        </div>
+
+                        <!-- Fibroid -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKsqHa4LFUOewBCqCrziUyNBT5v9fhFUzUVXXRlNrsfuueORr3fwj5tc_SiQT95t7NNtOs80v0--FS4fl5aU0AnD-9CnmJGzThqQbYzhPtov9uuTG__H5eeKuQoogrIbvg07pTyCaVJfL3bVJGEFq7eT4OGIXPaQ_OB1zDS5KgLR0mF5t06l6a3MvHKEiWkmufEX8P-S8vegkV6XmhpqN9omwxRggtJHTZQ5LFp0zn5AbIFuMR9nae6CpZq-7PPlrEfiGleqZyoOA">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    Fibroid</p>
+                            </div>
+                        </div>
+
+                        <!-- Asthma -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuChUGiexad53KraBQtCsnlxzOrGarET5F3cPmGM8zvf2dE7IpomqsDtAhusjlHitQanZ9Vivksxg7drwT9ZoLkFABAv-lxquIiWCG0Qo44b7sf2nAjxymnkE9jzycrQxzVChwyDLtl6mFmzbBXl_N7xCsLVNgjY6knTGHRiwS4nq4uIAiXLqXVnWGYlb8QHKhzuSOccCOSONuOuuAZRiBI3k_w2f2uk15WbE0v2L3iGMY2GyJ5-RF2ca54xLUCh30aN3b1PnBtvu-4">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    Asthma</p>
+                            </div>
+                        </div>
+
+                        <!-- Migraine -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB99EpyBtPv5IzOmAkM4rpufLEZ9pHpsE0cngj6qX2CewTEUHNNRpahh2pK5FoxLO_-4xFffQAeM3W2mN7pnpF4peJngYF_PpEGZlYyMhNXka6ThdPA9Y9VaJPamG19nVldO_AmB71ShH63TF6GQiPLGV2c2dwW9D_SzmfVUvImHxgwma3-LnHa21h2v5CLERnYisCFIIJhWXwVd13Fhg1jVCe5g5jEHRLwVsS2RZxueqCA2q5Al4aarMdj-Ox6I7ZGj5_5pKwCYZs">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    Migraine</p>
+                            </div>
+                        </div>
+
+                        <!-- Obesity -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG5OO1IyGOCLmHPbhmiYzh8qaRFA_iFocBKkYhvlCXdptzFq4lUibqjseNhx4hhn_MMzcFajxnAnJtfKGqSYFKkIApzmSQ_P6lmuFgrd6716hU9AuM-qvx2yaYit_LYnmXCXHIm0aS5PpLJY4SrBvGRvJUGAbEplRhPlO4HuWZeSOMu9TbOls1nICo2d-Ctf2jCOmj5kw7YI-TrLv70IkR4q5veW6STnUZ0WBIg3LVSszovgRZIKHunr0OUiG0HRGPxEuxGu-dn2M">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    Obesity</p>
+                            </div>
+                        </div>
+
+                        <!-- Joint Pain -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMEGuyTh1k8qs3L1cg86S-0rBofCZqTVkkHQ2_Jp1BE1LfIOgsZn9QiEj2CWVMeryZ_bpnWrRJg4MgTypPGzw1EAUA0xZJKfybSU1mpeqJiQcsCdH_IYUWGXoyAyP7UpdK8Kl8ZFhOVsnubC9tkh7ixLE0FCvE9h6GxStorMLssmdK8VRDwkXHjPXhF3uIb26k4Y5BjfY3b4hB2-Zf2eaLsYijHjvuetWeu4cB8_KZQ-m2fFwy7fUYffBk63nu4uoAcaBQQnFJ4hg">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    Joint Pain</p>
+                            </div>
+                        </div>
+
+                        <!-- PCOS -->
+                        <div
+                            class="min-w-[280px] md:min-w-[300px] snap-start group bg-white rounded-2xl border border-outline-variant overflow-hidden hover:shadow-xl transition-all clinic-card-hover cursor-pointer border-l-4 border-l-secondary">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj7f64N1xSkOWQtKQQlex7PbY9G1B0-EbqAMa5g2xlNRxXZ5HctyaZHhiyPz6f0V9MxxbLbn-JKHWkx1EY6Us7_CIvCSwaiHWC06OeTaZqzlK54klbVF1B0oPJePJVBFvmwJFF05TK9ikNtHGQRTXbLu16w5lRC95isFRxjnI75RmR45LKFlcShEEX3XA6GcnHXyPluLT-qfDgoM9f7Fs0Wf1bDrIxGssyNdxVYQFE2DwvkBINP3w9wREI22IkpizF5JRe_Kwrxi8">
+                            </div>
+                            <div class="p-4 text-center">
+                                <p
+                                    class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">
+                                    PCOS</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="this.previousElementSibling.scrollBy({left: 300, behavior: 'smooth'})"
+                        class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 z-10 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center shadow-xl opacity-0 group-hover/slider:opacity-100 transition-opacity duration-300 hover:bg-primary-container">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Features Grid -->
+        <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="text-center mb-16 transition-all duration-700 opacity-100 translate-y-0">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Why Choose Us</h2>
+            </div>
+            <div class="relative group/slider opacity-100 translate-y-0">
+                <!-- Navigation Buttons -->
+                <button onclick="this.nextElementSibling.scrollBy({left: -300, behavior: 'smooth'})"
+                    class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 z-10 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center shadow-xl opacity-0 group-hover/slider:opacity-100 transition-opacity duration-300 hover:bg-primary-container">
+                    <span class="material-symbols-outlined">chevron_left</span>
+                </button>
+
+                <!-- Scrollable Container -->
+                <div class="flex overflow-x-auto gap-gutter pb-8 snap-x snap-mandatory scroll-smooth no-scrollbar"
+                    style="scrollbar-width: none; -ms-overflow-style: none;">
+                    <!-- 24/7 Support -->
+                    <div
+                        class="min-w-[280px] md:min-w-[300px] snap-start p-8 bg-white border border-outline-variant rounded-2xl text-center clinic-card-hover transition-all border-l-4 border-l-secondary">
+                        <div
+                            class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-secondary text-4xl">support_agent</span>
+                        </div>
+                        <h3 class="font-headline-md mb-2">24/7 Support</h3>
+                        <p class="text-on-surface-variant font-body-md">Round-the-clock assistance for all your urgent
+                            medical queries.</p>
+                    </div>
+
+                    <!-- Expert Doctors -->
+                    <div
+                        class="min-w-[280px] md:min-w-[300px] snap-start p-8 bg-white border border-outline-variant rounded-2xl text-center clinic-card-hover transition-all border-l-4 border-l-secondary">
+                        <div
+                            class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-secondary text-4xl">medical_information</span>
+                        </div>
+                        <h3 class="font-headline-md mb-2">Expert Doctors</h3>
+                        <p class="text-on-surface-variant font-body-md">Highly qualified specialists dedicated to your
+                            holistic recovery.</p>
+                    </div>
+
+                    <!-- Online Appointments -->
+                    <div
+                        class="min-w-[280px] md:min-w-[300px] snap-start p-8 bg-white border border-outline-variant rounded-2xl text-center clinic-card-hover transition-all border-l-4 border-l-secondary">
+                        <div
+                            class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-secondary text-4xl">event_available</span>
+                        </div>
+                        <h3 class="font-headline-md mb-2">Online Appointments</h3>
+                        <p class="text-on-surface-variant font-body-md">Hassle-free digital booking to save your
+                            valuable time.</p>
+                    </div>
+
+                    <!-- Trusted Care -->
+                    <div
+                        class="min-w-[280px] md:min-w-[300px] snap-start p-8 bg-white border border-outline-variant rounded-2xl text-center clinic-card-hover transition-all border-l-4 border-l-secondary">
+                        <div
+                            class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-secondary text-4xl">volunteer_activism</span>
+                        </div>
+                        <h3 class="font-headline-md mb-2">Trusted Care</h3>
+                        <p class="text-on-surface-variant font-body-md">Your health is our ultimate priority with
+                            transparent treatments.</p>
+                    </div>
+                </div>
+
+                <button onclick="this.previousElementSibling.scrollBy({left: 300, behavior: 'smooth'})"
+                    class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 z-10 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center shadow-xl opacity-0 group-hover/slider:opacity-100 transition-opacity duration-300 hover:bg-primary-container">
+                    <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+            </div>
+        </section>
+    </main>
+    <!---->
+    <footer class="bg-primary text-white pt-20 pb-10">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-4 gap-12 mb-20">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-xl"
+                            style="font-variation-settings: 'FILL' 1;">medical_services</span>
+                    </div>
+                    <span class="font-headline-md font-bold">AROGYA</span>
+                </div>
+                <p class="text-on-primary-container text-body-md mb-6">
+                    Your trusted medical center offering expert care and advanced electrohomeopathic treatment for a
+                    healthier tomorrow.
+                </p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-lg">face_nod</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-lg">contact_support</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-lg">photo_camera</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-headline-md mb-8">Quick Links</h4>
+                <ul class="space-y-4 font-label-md opacity-80">
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="#">About</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="#">Mission</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="#">Appointment</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="#">Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-headline-md mb-8">Resources</h4>
+                <ul class="space-y-4 font-label-md opacity-80">
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">Privacy
+                            Policy</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">Terms of
+                            Service</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">Contact
+                            Us</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">FAQs</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-headline-md mb-8">Contact</h4>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-secondary-fixed">location_on</span>
+                        <span class="text-body-md opacity-80">Jhansi, Uttar Pradesh, India</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-secondary-fixed">call</span>
+                        <span class="text-body-md opacity-80">+91 8318520061</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-secondary-fixed">mail</span>
+                        <span class="text-body-md opacity-80">support@arogyaherbal.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/10 pt-10 text-center">
+            <p class="font-label-md opacity-60">© 2024 Arogya Electrohomeopathic Center. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp FAB -->
+    <a class="fixed bottom-8 right-8 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform active:scale-95 z-[100]"
+        href="https://wa.me/918318520061" target="_blank">
+        <svg fill="currentColor" height="32" viewBox="0 0 16 16" width="32" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.562 6.562 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z">
+            </path>
+        </svg>
+    </a>
+    <a class="fixed bottom-8 left-8 w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform active:scale-95 z-[100]"
+        href="#">
+        <span class="material-symbols-outlined text-4xl">calendar_month</span>
+    </a>
+
+    <script>
+        // Hero Slideshow Logic
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.hero-slide');
+        const dots = document.querySelectorAll('.pagination-dot');
+
+        function updateSlides() {
+            slides.forEach((slide, index) => {
+                if (index === currentSlide) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+            dots.forEach((dot, index) => {
+                if (index === currentSlide) {
+                    dot.classList.add('bg-white');
+                    dot.classList.remove('bg-white/50');
+                } else {
+                    dot.classList.remove('bg-white');
+                    dot.classList.add('bg-white/50');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            updateSlides();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            updateSlides();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateSlides();
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach</script>
+    <div id="snapdom-sandbox" data-snapdom-sandbox="true" aria-hidden="true"
+        style="position: absolute; left: -9999px; top: -9999px; width: 0px; height: 0px; overflow: hidden;"></div>
+</body>
+
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "on-tertiary-container": "#c4d6ff",
+                            "inverse-on-surface": "#ebf2f4",
+                            "secondary-container": "#80f98b",
+                            "on-secondary-fixed-variant": "#00531a",
+                            "on-tertiary-fixed": "#001a41",
+                            "on-primary-fixed": "#002110",
+                            "surface-variant": "#dde4e6",
+                            "surface-bright": "#f4fafd",
+                            "on-background": "#161d1f",
+                            "outline": "#6f7a70",
+                            "on-surface": "#161d1f",
+                            "inverse-primary": "#81d9a1",
+                            "surface-tint": "#046d3f",
+                            "tertiary-fixed": "#d8e2ff",
+                            "surface-container-highest": "#dde4e6",
+                            "outline-variant": "#bec9be",
+                            "on-primary-container": "#91e9b0",
+                            "error": "#ba1a1a",
+                            "surface-dim": "#d4dbdd",
+                            "tertiary": "#004290",
+                            "primary": "#00502d",
+                            "on-error": "#ffffff",
+                            "primary-container": "#006b3e",
+                            "on-secondary": "#ffffff",
+                            "on-secondary-container": "#007327",
+                            "surface-container": "#e8eff1",
+                            "primary-fixed-dim": "#81d9a1",
+                            "secondary-fixed-dim": "#66df75",
+                            "error-container": "#ffdad6",
+                            "secondary-fixed": "#83fc8e",
+                            "primary-fixed": "#9df5bc",
+                            "inverse-surface": "#2b3234",
+                            "tertiary-container": "#0059bc",
+                            "on-tertiary": "#ffffff",
+                            "background": "#f4fafd",
+                            "on-surface-variant": "#3f4941",
+                            "surface": "#f4fafd",
+                            "secondary": "#006e25",
+                            "surface-container-lowest": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "on-primary-fixed-variant": "#00522e",
+                            "surface-container-low": "#eef5f7",
+                            "on-primary": "#ffffff",
+                            "tertiary-fixed-dim": "#adc7ff",
+                            "on-secondary-fixed": "#002106",
+                            "on-tertiary-fixed-variant": "#004493",
+                            "surface-container-high": "#e2e9ec"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                        },
+                        "spacing": {
+                            "gutter": "24px",
+                            "stack-lg": "32px",
+                            "container-max": "1200px",
+                            "margin-mobile": "20px",
+                            "margin-desktop": "64px",
+                            "stack-md": "16px",
+                            "section-padding": "80px",
+                            "stack-sm": "8px"
+                        },
+                        "fontFamily": {
+                            "body-lg": ["Work Sans"],
+                            "label-sm": ["Work Sans"],
+                            "body-md": ["Work Sans"],
+                            "headline-lg": ["Manrope"],
+                            "headline-md": ["Manrope"],
+                            "headline-xl": ["Manrope"],
+                            "label-md": ["Work Sans"],
+                            "headline-lg-mobile": ["Manrope"]
+                        },
+                        "fontSize": {
+                            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "label-sm": ["12px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                            "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                            "headline-lg": ["32px", { "lineHeight": "1.25", "fontWeight": "700" }],
+                            "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                            "headline-xl": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                            "headline-lg-mobile": ["26px", { "lineHeight": "1.25", "fontWeight": "700" }]
+                        }
+                    },
+                },
+            }
+        } catch (_e) { }</script>
+</head>
+
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+    <!-- Top Navigation Bar -->
+    <header
+        class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+        <div class="flex items-center gap-stack-sm">
+            <div class="w-10 h-10 bg-primary-container rounded-full flex items-center justify-center">
+                <span class="material-symbols-outlined text-on-primary" style="font-variation-settings: 'FILL' 1;"
+                    data-original-icon="medical_services">medical_services</span>
+            </div>
+            <span class="font-headline-md text-headline-md font-bold text-primary hidden md:block">Arogya
+                Electrohomeopathic</span>
+            <span class="font-headline-md text-headline-md font-bold text-primary md:hidden">AEHC</span>
+        </div>
+        <nav class="hidden lg:flex items-center gap-gutter">
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="code.html">Home</a>
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="code.html#about">About</a>
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="code.html#appointment">Appointment</a>
+            <a class="font-body-md text-secondary font-bold nav-link-active" href="downloads.html">Download</a>
+            <a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors duration-200"
+                href="code.html#mission">Mission</a>
+        </nav>
+        <button
+            class="bg-primary-container text-on-primary px-6 py-3 rounded-xl font-label-md hover:opacity-90 transition-all active:scale-95 shadow-lg shadow-primary-container/20">
+            Book Now
+        </button>
+    </header>
+
+    <main class="pt-28 flex-grow">
+        <!-- Patient Downloads Section -->
+        <section id="downloads" class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="text-center mb-16 space-y-3">
+                <span class="text-secondary font-bold uppercase tracking-widest text-label-md">Patient Materials</span>
+                <h1 class="font-headline-xl text-4xl md:text-5xl font-bold text-primary leading-tight">Resource Center & PDF Downloads</h1>
+                <p class="text-on-surface-variant font-body-md max-w-xl mx-auto leading-relaxed">
+                    Access vital clinical forms, wellness guides, and dosage instructions designed to support your treatment journey.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl border border-outline-variant/30 p-6 flex flex-col justify-between hover:shadow-xl transition-all duration-300 border-t-4 border-t-secondary shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center text-secondary mb-5">
+                            <span class="material-symbols-outlined text-2xl">description</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md font-bold text-on-surface mb-2 leading-snug">Arogya Clinic Brochure</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm leading-relaxed mb-6">
+                            A comprehensive guide to our clinic's history, spagyric treatment philosophies, and consultation timings.
+                        </p>
+                    </div>
+                    <a href="/downloads/arogya_clinic_brochure.pdf" download class="w-full flex items-center justify-center gap-2 bg-primary hover:opacity-90 text-white px-4 py-2.5 rounded-xl font-label-md transition-all mt-auto shadow-md">
+                        <span class="material-symbols-outlined text-sm">download</span>
+                        <span>Download PDF</span>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl border border-outline-variant/30 p-6 flex flex-col justify-between hover:shadow-xl transition-all duration-300 border-t-4 border-t-secondary shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center text-secondary mb-5">
+                            <span class="material-symbols-outlined text-2xl">description</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md font-bold text-on-surface mb-2 leading-snug">Patient Intake Form</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm leading-relaxed mb-6">
+                            Printable offline registration and medical history form. Fill this out ahead to save time on your clinic visit.
+                        </p>
+                    </div>
+                    <a href="/downloads/patient_intake_form.pdf" download class="w-full flex items-center justify-center gap-2 bg-primary hover:opacity-90 text-white px-4 py-2.5 rounded-xl font-label-md transition-all mt-auto shadow-md">
+                        <span class="material-symbols-outlined text-sm">download</span>
+                        <span>Download PDF</span>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl border border-outline-variant/30 p-6 flex flex-col justify-between hover:shadow-xl transition-all duration-300 border-t-4 border-t-secondary shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center text-secondary mb-5">
+                            <span class="material-symbols-outlined text-2xl">description</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md font-bold text-on-surface mb-2 leading-snug">Diet & Wellness Guidelines</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm leading-relaxed mb-6">
+                            Recommended diet modifications and lifestyle practices to complement your organic botanical remedies.
+                        </p>
+                    </div>
+                    <a href="/downloads/diet_wellness_guide.pdf" download class="w-full flex items-center justify-center gap-2 bg-primary hover:opacity-90 text-white px-4 py-2.5 rounded-xl font-label-md transition-all mt-auto shadow-md">
+                        <span class="material-symbols-outlined text-sm">download</span>
+                        <span>Download PDF</span>
+                    </a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl border border-outline-variant/30 p-6 flex flex-col justify-between hover:shadow-xl transition-all duration-300 border-t-4 border-t-secondary shadow-sm">
+                    <div>
+                        <div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center text-secondary mb-5">
+                            <span class="material-symbols-outlined text-2xl">description</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md font-bold text-on-surface mb-2 leading-snug">Remedy Dosage Instructions</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm leading-relaxed mb-6">
+                            Important usage instructions on how to consume, store, and maximize the efficacy of electrohomeopathic solutions.
+                        </p>
+                    </div>
+                    <a href="/downloads/remedy_dosage_guidelines.pdf" download class="w-full flex items-center justify-center gap-2 bg-primary hover:opacity-90 text-white px-4 py-2.5 rounded-xl font-label-md transition-all mt-auto shadow-md">
+                        <span class="material-symbols-outlined text-sm">download</span>
+                        <span>Download PDF</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-primary text-white pt-20 pb-10 mt-16 rounded-t-3xl">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-4 gap-12 mb-20">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-xl"
+                            style="font-variation-settings: 'FILL' 1;">medical_services</span>
+                    </div>
+                    <span class="font-headline-md font-bold">AROGYA</span>
+                </div>
+                <p class="text-on-primary-container text-body-md mb-6">
+                    Your trusted medical center offering expert care and advanced electrohomeopathic treatment for a
+                    healthier tomorrow.
+                </p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-lg">face_nod</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-lg">contact_support</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-lg">photo_camera</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-headline-md mb-8">Quick Links</h4>
+                <ul class="space-y-4 font-label-md opacity-80">
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="code.html#about">About</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="code.html#mission">Mission</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="code.html#appointment">Appointment</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block"
+                            href="code.html#services">Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-headline-md mb-8">Resources</h4>
+                <ul class="space-y-4 font-label-md opacity-80">
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">Privacy
+                            Policy</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">Terms of
+                            Service</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">Contact
+                            Us</a></li>
+                    <li class=""><a class="hover:opacity-100 hover:translate-x-2 transition-all block" href="#">FAQs</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-headline-md mb-8">Contact</h4>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-secondary-fixed">location_on</span>
+                        <span class="text-body-md opacity-80">Jhansi, Uttar Pradesh, India</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-secondary-fixed">call</span>
+                        <span class="text-body-md opacity-80">+91 8318520061</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-secondary-fixed">mail</span>
+                        <span class="text-body-md opacity-80">support@arogyaherbal.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/10 pt-10 text-center">
+            <p class="font-label-md opacity-60">© 2024 Arogya Electrohomeopathic Center. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
